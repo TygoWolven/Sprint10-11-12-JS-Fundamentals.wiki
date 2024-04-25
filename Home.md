@@ -4,3 +4,5 @@ In deze wiki ga ik ``Javascript`` functies documenteren die ik mijzelf heb aange
 Dit kan gaan over van alles, benieuwd wat ik heb geleerd? Check dan even de [Inhoudsopgave!](https://github.com/TygoWolven/Sprint10-JS-Fundamentals/wiki#inhoudsopgave)
 
 ## Inhoudsopgave
+
+[Het ``Slicen`` van tekst met '...'](https://github.com/TygoWolven/Sprint10-JS-Fundamentals/wiki/Wat-heb-ik-geleerd%3F#het-slicen-van-tekst-met-)
