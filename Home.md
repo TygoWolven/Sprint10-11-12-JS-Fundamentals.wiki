@@ -5,4 +5,6 @@ Dit kan gaan over van alles, benieuwd wat ik heb geleerd? Check dan even de [Inh
 
 ## Inhoudsopgave
 
-[Het ``Slicen`` van tekst met '...'](https://github.com/TygoWolven/Sprint10-JS-Fundamentals/wiki/Wat-heb-ik-geleerd%3F#het-slicen-van-tekst-met-)
+[Wat heb ik geleerd?](https://github.com/TygoWolven/Sprint10-JS-Fundamentals/wiki/Wat-heb-ik-geleerd%3F)
+
+- [Het ``Slicen`` van tekst met '...'](https://github.com/TygoWolven/Sprint10-JS-Fundamentals/wiki/Wat-heb-ik-geleerd%3F#het-slicen-van-tekst-met-)
