@@ -9,3 +9,7 @@
 ## Een ``filter`` op basis van ``radiobuttons``
 
 ![image](https://github.com/TygoWolven/Sprint10-JS-Fundamentals/assets/144010858/749d0105-0196-40cc-b666-bafa6fe0a1da)
+
+## Een ``client-side`` post/fetch afhandeling
+
+![image](https://github.com/TygoWolven/Sprint10-JS-Fundamentals/assets/144010858/2a2c01b9-b46e-4747-bc7c-9dfec512b211)
