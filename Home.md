@@ -9,4 +9,6 @@ Dit kan gaan over van alles, benieuwd wat ik heb geleerd? Check dan even de [Inh
 
 > [Het ``Slicen`` van tekst met '...'](https://github.com/TygoWolven/Sprint10-JS-Fundamentals/wiki/Wat-heb-ik-geleerd%3F#het-slicen-van-tekst-met-)
 
-> _[Het maken van een ``onscroll`` progressiebalk](https://github.com/TygoWolven/Sprint10-JS-Fundamentals/wiki/Wat-heb-ik-geleerd%3F#het-maken-van-een-onscroll-progressiebalk)_
+> [Het maken van een ``onscroll`` progressiebalk](https://github.com/TygoWolven/Sprint10-JS-Fundamentals/wiki/Wat-heb-ik-geleerd%3F#het-maken-van-een-onscroll-progressiebalk)
+
+> [Een ``filter`` op basis van ``radiobuttons``](https://github.com/TygoWolven/Sprint10-JS-Fundamentals/wiki/Wat-heb-ik-geleerd%3F#een-filter-op-basis-van-radiobuttons)
