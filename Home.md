@@ -12,3 +12,5 @@ Dit kan gaan over van alles, benieuwd wat ik heb geleerd? Check dan even de [Inh
 > [Het maken van een ``onscroll`` progressiebalk](https://github.com/TygoWolven/Sprint10-JS-Fundamentals/wiki/Wat-heb-ik-geleerd%3F#het-maken-van-een-onscroll-progressiebalk)
 
 > [Een ``filter`` op basis van ``radiobuttons``](https://github.com/TygoWolven/Sprint10-JS-Fundamentals/wiki/Wat-heb-ik-geleerd%3F#een-filter-op-basis-van-radiobuttons)
+
+> [Een ``client-side`` post/fetch afhandeling](https://github.com/TygoWolven/Sprint10-JS-Fundamentals/wiki/Wat-heb-ik-geleerd%3F#een-client-side-postfetch-afhandeling)
