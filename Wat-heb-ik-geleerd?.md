@@ -2,6 +2,6 @@
 
 ![image](https://github.com/TygoWolven/Sprint10-JS-Fundamentals/assets/144010858/4fd3d86d-7881-4d06-84cf-f9a4bcb1923a)
 
-## Het maken van een ``Progressiebalk``
+## Het maken van een ``onscroll`` progressiebalk
 
 ![image](https://github.com/TygoWolven/Sprint10-JS-Fundamentals/assets/144010858/ad85f1cc-09e8-4b85-bee2-04ac42dc3b56)
