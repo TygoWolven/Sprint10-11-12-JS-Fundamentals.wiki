@@ -4,12 +4,12 @@ In deze leertaak krijgen wij een programma aangeboden. Namelijk learnjavascript.
 
 ## Hoofdstuk 2: ``Strings``
 
-## Hoofdstuk 3
+## Hoofdstuk 3: ``Numbers``
 
-## Hoofdstuk 4
+## Hoofdstuk 4: ``Variables``
 
-## Hoofdstuk 5
+## Hoofdstuk 5: ``Conditions``
 
-## Hoofdstuk 6
+## Hoofdstuk 6: ``Arrays I``
 
-## Hoofdstuk 7
+## Hoofdstuk 7: ``Arrays II & Callbacks``
