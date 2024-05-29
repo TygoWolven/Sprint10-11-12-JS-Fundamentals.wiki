@@ -1,6 +1,6 @@
 In deze leertaak krijgen wij een programma aangeboden. Namelijk learnjavascript.online. In Sprint 11 ben ik begonnen met het volgen van deze lessen. Er zijn totaal 7 hoofdstukken die je gratis kunt volgen. Mocht je dan nog meer willen leren dan moet je upgraden naar een betaald account.
 
-Mijn plan is om elke week een hoofdstuk af te ronden van deze cursus. Zo ben ik aan het einde van Sprint 12 precies klaar met deze cursus. Naast deze hoofdstukken is er natuurlijk ook nog ruimte om zelf wat bij te leren. Dit zal ik documenteren in een andere wiki-pagina.
+Mijn plan is om elke week een hoofdstuk af te ronden van deze cursus. Zo ben ik aan het einde van Sprint 12 precies klaar met deze cursus. Naast deze hoofdstukken is er natuurlijk ook nog ruimte om zelf wat bij te leren. Dit zal ik documenteren in een andere [wiki-pagina](https://github.com/TygoWolven/Sprint10-11-12-JS-Fundamentals/wiki/Wat-heb-ik-zelf-geleerd%3F).
 
 ## Hoofdstuk 1: ``Basic Functions``
 
