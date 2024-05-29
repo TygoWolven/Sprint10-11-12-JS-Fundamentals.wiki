@@ -1,1 +1,1 @@
-In deze leertaak krijgen wij een programma aangeboden. Namelijk learnjavascript.online.
+In deze leertaak krijgen wij een programma aangeboden. Namelijk learnjavascript.online. In Sprint 11 ben ik begonnen met het volgen van deze lessen. 
