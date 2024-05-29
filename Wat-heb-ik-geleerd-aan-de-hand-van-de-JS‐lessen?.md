@@ -2,7 +2,9 @@ In deze leertaak krijgen wij een programma aangeboden. Namelijk learnjavascript.
 
 ## Hoofdstuk 1: ``Basic Functions``
 
-## Hoofdstuk 2: ``Strings``
+## Hoofdstuk 2: ``Strings I``
+
+Ik kreeg een beetje moeite bij opdracht: "Nutrition Table I". Hier moest ik een HTML String terugsturen. Dit ging mij goed af alleen was de opdracht nog niet voltooid. Ik had geen idee wat dit was en na 5 minuten kwam ik er nog steeds niet uit. Toen besloot ik op de "Solution" te klikken, bleek dat ik 1 lettertje binnen het HTML-element over het hoofd gezien had. Deze had ik gecorrigeerd en toen was de opdracht voltooid.
 
 ## Hoofdstuk 3: ``Numbers``
 
