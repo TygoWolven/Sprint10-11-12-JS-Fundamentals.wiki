@@ -1,1 +1,1 @@
-In deze leertaak krijgen wij een programma aangeboden.
+In deze leertaak krijgen wij een programma aangeboden. Namelijk learnjavascript.online.
