@@ -1,1 +1,1 @@
-.
+In deze leertaak krijgen wij een programma aangeboden.
