@@ -16,6 +16,9 @@ In dit hoofdstuk kreeg ik allemaal informatie over wat je kunt doen met strings.
 Al deze punten kon ik redelijk snel begrijpen, maar bij een bepaalde opgave kreeg ik een beetje moeite. Dat was bij de opdracht: "Nutrition Table I". Hier moest ik een HTML String terugsturen. Dit ging mij goed af alleen was de opdracht nog niet voltooid. Ik had geen idee waar dit door kwam, en na 5 minuten kwam ik er nog steeds niet uit. Toen besloot ik op de "Solution" te klikken, bleek dat ik 1 lettertje binnen het HTML-element over het hoofd had gezien. Deze had ik gecorrigeerd en toen was de opdracht voltooid.
 
 ## Hoofdstuk 3: ``Numbers`` ✅
+Hoofdstuk nummer 3 was een hoofdstuk waar ik wat meer bij na moest denken. Zo werd mij aangeleerd hoe ik cijfers op veel verschillende manieren kan gebruiken in Javascript. Zo heb ik een cijfer moeten omzetten naar een string, maar ook andersom. 
+
+In de laatste vraag van dit hoofdstuk ging het om ``Get division remainer by 2``. Dit vond ik een vrij lastige opgave omdat ik niet helemaal snapte wat nu de bedoeling was. Dat kwam vooral omdat hier een wat complexere formule bij kwam kijken. Na een aantal dingen geprobeerd te hebben kwam ik er wel uit, maar ik denk dat het een goed idee als ik hier binnenkort nogmaals even naar kijk.
 
 ## Hoofdstuk 4: ``Variables``
 
