@@ -2,13 +2,13 @@ In deze leertaak krijgen wij een programma aangeboden. Namelijk learnjavascript.
 
 Mijn plan is om elke week een hoofdstuk af te ronden van deze cursus. Zo ben ik aan het einde van Sprint 12 precies klaar met deze cursus. Naast deze hoofdstukken is er natuurlijk ook nog ruimte om zelf wat bij te leren. Dit zal ik documenteren in een andere [wiki-pagina](https://github.com/TygoWolven/Sprint10-11-12-JS-Fundamentals/wiki/Wat-heb-ik-zelf-geleerd%3F).
 
-## Hoofdstuk 1: ``Basic Functions``
+## Hoofdstuk 1: ``Basic Functions`` ✅
 
-## Hoofdstuk 2: ``Strings I``
+## Hoofdstuk 2: ``Strings I`` ✅
 
 Ik kreeg een beetje moeite bij opdracht: "Nutrition Table I". Hier moest ik een HTML String terugsturen. Dit ging mij goed af alleen was de opdracht nog niet voltooid. Ik had geen idee wat dit was en na 5 minuten kwam ik er nog steeds niet uit. Toen besloot ik op de "Solution" te klikken, bleek dat ik 1 lettertje binnen het HTML-element over het hoofd gezien had. Deze had ik gecorrigeerd en toen was de opdracht voltooid.
 
-## Hoofdstuk 3: ``Numbers``
+## Hoofdstuk 3: ``Numbers`` ✅
 
 ## Hoofdstuk 4: ``Variables``
 
