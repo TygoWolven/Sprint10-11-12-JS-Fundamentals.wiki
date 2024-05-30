@@ -5,8 +5,14 @@ Mijn plan is om elke week een hoofdstuk af te ronden van deze cursus. Zo ben ik 
 ## Hoofdstuk 1: ``Basic Functions`` ✅
 
 ## Hoofdstuk 2: ``Strings I`` ✅
+In dit hoofdstuk kreeg ik allemaal informatie over wat je kunt doen met strings. Zo heb ik een aantal dingen geleerd:
+- Hoe je de lengte van een string kunt achterhalen.
+- Hoe je strings kunt omzetten tot hoofdletters of kleine letters.
+- Hoe je de eerste of de laatste letter van een string kunt verkrijgen.
+- Hoe je een bepaald aantal characters van een string kunt verkrijgen.
+- Hoe je variabelen kunt inzetten in een string.
 
-Ik kreeg een beetje moeite bij opdracht: "Nutrition Table I". Hier moest ik een HTML String terugsturen. Dit ging mij goed af alleen was de opdracht nog niet voltooid. Ik had geen idee waar dit door kwam, en na 5 minuten kwam ik er nog steeds niet uit. Toen besloot ik op de "Solution" te klikken, bleek dat ik 1 lettertje binnen het HTML-element over het hoofd had gezien. Deze had ik gecorrigeerd en toen was de opdracht voltooid.
+Al deze punten kon ik redelijk snel begrijpen, maar bij een bepaalde opgave kreeg ik een beetje moeite. Dat was bij de opdracht: "Nutrition Table I". Hier moest ik een HTML String terugsturen. Dit ging mij goed af alleen was de opdracht nog niet voltooid. Ik had geen idee waar dit door kwam, en na 5 minuten kwam ik er nog steeds niet uit. Toen besloot ik op de "Solution" te klikken, bleek dat ik 1 lettertje binnen het HTML-element over het hoofd had gezien. Deze had ik gecorrigeerd en toen was de opdracht voltooid.
 
 ## Hoofdstuk 3: ``Numbers`` ✅
 
