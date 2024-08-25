@@ -8,6 +8,8 @@ Hoofdstuk 2 was wel een nuttig hoofdstuk, dit gaat om strings. Strings maak je d
 ````JS
 function startAnimation (){
 	planeIcon.classList.add('planeAnimation')
+
+	buttonText.textContent = "Uw vraag is verstuurd!"
 }
 ````
 
