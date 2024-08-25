@@ -30,3 +30,13 @@ function showList(val) {
     }
 }
 ````
+
+Hoofdstuk 4 is alles dat gaat om variabelen.
+
+````JS
+const planeIcon = document.getElementById('planeIcon'),
+	  contactForm = document.querySelector('form.send')
+````
+````JS
+let form = document.querySelector('form.like')
+````
