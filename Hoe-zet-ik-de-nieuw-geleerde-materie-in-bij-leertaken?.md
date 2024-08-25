@@ -1,1 +1,1 @@
-Bij het kopje "[Wat heb ik geleerd aan de hand van de JS](https://github.com/TygoWolven/Sprint10-11-12-JS-Fundamentals/wiki/Wat-heb-ik-geleerd-aan-de-hand-van-de-JS%E2%80%90lessen%3F)"
+Bij het kopje "[Wat heb ik geleerd aan de hand van de JS-Lessen?](https://github.com/TygoWolven/Sprint10-11-12-JS-Fundamentals/wiki/Wat-heb-ik-geleerd-aan-de-hand-van-de-JS%E2%80%90lessen%3F)"
