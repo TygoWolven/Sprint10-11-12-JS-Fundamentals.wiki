@@ -46,7 +46,7 @@ Hiervoor zijn een aantal tekens met allemaal hun eigen betekenis:
 ## Hoofdstuk 6: ``Arrays I`` ✅
 Hoofdstuk 6 is het eerste deel dat gaat over de Arrays. Toen ik dit woord zag kwam er direct een deel van herkenning naar boven, omdat ik al eens gebruik had gemaakt van Arrays. Binnen arrays kun je van alles kwijt, zowel cijfers als strings.
 
-Je kunt in Javascript meer elementen toevoegen in een array door ``.push`` te gebruiken. Dit zou je bijvoorbeeld binnen een functie kunnen zetten, dat elke keer als de functie wordt gebruikt er iets wordt toegevoegd aan de array. Ook kun je de lengte van de array opvragen door ``.lenght`` te gebruiken.
+Je kunt in Javascript meer elementen toevoegen in een array door ``.push`` te gebruiken. Dit zou je bijvoorbeeld binnen een functie kunnen zetten, dat elke keer als de functie wordt gebruikt er iets wordt toegevoegd aan de array. Ook kun je de lengte van de array opvragen door ``.length`` te gebruiken.
 
 Wat ik heel gek vond tijdens het maken van dit hoofdstuk, is dat als je een element wilt pakken uit de array je begint met tellen bij 0. Waarom zou je niet gewoon bij 1 beginnen? Blijkbaar komt dat doordat er binnen een array allemaal elementen zitten, en de array dan het element pakt dat op 0 elementen afstand zit. Dus als de array dan een element zou pakken op 1 element afstand, zou dat de 2e naam binnen de array zijn.
 
