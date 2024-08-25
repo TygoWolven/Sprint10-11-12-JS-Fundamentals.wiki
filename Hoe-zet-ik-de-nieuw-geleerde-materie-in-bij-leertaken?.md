@@ -1,7 +1,9 @@
 Bij het kopje "[Wat heb ik geleerd aan de hand van de JS-Lessen?](https://github.com/TygoWolven/Sprint10-11-12-JS-Fundamentals/wiki/Wat-heb-ik-geleerd-aan-de-hand-van-de-JS%E2%80%90lessen%3F)" heb ik korte notities gemaakt van wat er is behandeld bij de JS-Fundamentals. Bij dit kopje ga ik echter noteren wat ik hiervan heb kunnen toepassen bij mijn leertaken.
 
+## Hoofdstuk 1: ``Basic Functions`` 
 Om te beginnen bij het eerste hoofdstuk, hiervan heb ik nog niets weten toe te passen in mijn projecten. Simpelweg omdat ik nog niks heb hoeven optellen of vermenigvuldigen, dit is namelijk alles wat er in het eerste hoofdstuk werd besproken.
 
+## Hoofdstuk 2: ``Strings I`` 
 Hoofdstuk 2 was wel een nuttig hoofdstuk, dit gaat om strings. Strings maak je door de ``"`` en ``'`` icoontjes te gebruiken. Alle tekst die hier binnen staat zal gezien worden als string. Zo heb ik dit bijvoorbeeld ingezet bij het maken van functies.
 ````JS
 function startAnimation (){
@@ -9,10 +11,10 @@ function startAnimation (){
 }
 ````
 
+## Hoofdstuk 3: ``Numbers`` 
 Het volgende hoofdstuk is Hoofdstuk 3, en gaat om nummers. 
 
-
-
+## Hoofdstuk 4: ``Variables`` 
 Hoofdstuk 4 is alles dat gaat om variabelen.
 
 ````JS
@@ -23,6 +25,7 @@ const planeIcon = document.getElementById('planeIcon'),
 let form = document.querySelector('form.like')
 ````
 
+## Hoofdstuk 5: ``Conditions`` 
 Hoofdstuk 5 Conditions
 
 ````JS
@@ -54,6 +57,7 @@ function showList(val) {
 }
 ````
 
+## Hoofdstuk 6: ``Arrays I`` 
 Hoofdstuk 6
 Arrays
 
@@ -78,3 +82,5 @@ app.post('/contact', async function (request, response) {
 questions.push(request.body.info)
 
 ````
+
+## Hoofdstuk 7: ``Arrays II & Callbacks``
