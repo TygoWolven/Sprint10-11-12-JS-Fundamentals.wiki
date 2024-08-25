@@ -99,7 +99,7 @@ Verder kun je ook door arrays heen loopen met een ``forEach`` loop. Dit heb ik o
       <ul id="listVraag">
         <% hallenData.forEach(function(database) { %>
           <% if (database.type == 'vraag' ) { %>
-▼           <li class="activityItem">
+>           <li class="activityItem">
             </li>
           <% } %>
         <% }) %>
