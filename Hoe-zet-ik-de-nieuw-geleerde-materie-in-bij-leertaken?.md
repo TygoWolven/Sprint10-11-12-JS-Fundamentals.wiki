@@ -14,7 +14,7 @@ function startAnimation (){
 ````
 
 ## Hoofdstuk 3: ``Numbers`` 
-Het volgende hoofdstuk is Hoofdstuk 3, en gaat om nummers. 
+
 
 ## Hoofdstuk 4: ``Variables`` 
 Hoofdstuk 4 is alles dat gaat om variabelen.
