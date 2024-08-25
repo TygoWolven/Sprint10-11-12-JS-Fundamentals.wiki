@@ -64,3 +64,17 @@ app.get('/vraag-aanbod/:serviceId', function(request, response) {
 	})
 })
 ````
+
+````JS
+app.post('/contact', async function (request, response) {
+	questions.push(request.body.info)
+	
+	await new Promise(resolve => setTimeout(resolve, 1200))
+
+	response.redirect(303, '/completed')
+})
+````
+````JS
+questions.push(request.body.info)
+
+````
