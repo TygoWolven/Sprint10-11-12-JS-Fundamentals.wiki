@@ -93,4 +93,6 @@ questions.push(request.body.info)
 
 ````
 
+Verder kun je ook door arrays heen loopen met een ``forEach`` loop. Dit heb ik ook toegepast in 1 van mijn laatste projecten. 
+
 ## Hoofdstuk 7: ``Arrays II & Callbacks``
