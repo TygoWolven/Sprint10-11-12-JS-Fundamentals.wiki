@@ -23,7 +23,7 @@ In de laatste vraag van dit hoofdstuk ging het om ``Get division remainder by 2`
 ## Hoofdstuk 4: ``Variables`` ✅
 In dit hoofdstuk werden de variabelen ``let`` en ``const`` behandeld. Deze kende ik al heel goed omdat ik deze al vaak heb moeten gebruiken binnen mijn projecten. Uit dit hoofdstuk is mij wel duidelijker geworden wat precies het verschil is tussen deze 2. Zo kun je de ``let`` later nog opnieuw toewijzen, terwijl de ``const`` dat niet meer kan.
 
-## Hoofdstuk 5: ``Conditions``
+## Hoofdstuk 5: ``Conditions`` ✅
 Alles in dit hoofdstuk gaat om de ``if`` & ``else`` statements binnen Javascript, maar voor deze statements heb je verschillende ``conditions`` om te gebruiken. Dat is iets waar je meer over leert als je dit hoofdstuk maakt. Zo heb ik geleerd dat je ook variabelen kunt gebruiken als ``conditions``. Denk hierbij aan het volgende:
 
 ````JS
@@ -43,6 +43,9 @@ Hiervoor zijn een aantal tekens met allemaal hun eigen betekenis:
 - is gelijk aan ===
 - is niet gelijk aan !==
 
-## Hoofdstuk 6: ``Arrays I``
+## Hoofdstuk 6: ``Arrays I`` ✅
+Hoofdstuk 6 is het eerste deel dat gaat over de Arrays. Toen ik dit woord zag kwam er direct een deel van herkenning naar boven, omdat ik al eens gebruik had gemaakt van Arrays.
+
+Wat ik heel gek vond tijdens het maken van dit hoofdstuk, is dat je bij het tellen binnen arrays begint bij 0. Waarom zou je niet gewoon bij 1 beginnen?
 
 ## Hoofdstuk 7: ``Arrays II & Callbacks``
