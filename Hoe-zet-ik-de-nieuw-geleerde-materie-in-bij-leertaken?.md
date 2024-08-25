@@ -20,8 +20,8 @@ function startAnimation (){
 Hoofdstuk 4 is het hoofdstuk van de variabelen. Hierbij hebben we het over ``let`` en ``const`` om variabelen aan te maken. Hier maakt elke developer oneindig gebruik van, dus ik ook! Hierbij een aantal voorbeelden waar ik deze heb ingezet.
 
 ````JS
-const planeIcon = document.getElementById('planeIcon'),
-	  contactForm = document.querySelector('form.send')
+const listVraag = document.getElementById('listVraag'),
+      listAanbod = document.getElementById('listAanbod')
 ````
 ````JS
 let form = document.querySelector('form.like')
