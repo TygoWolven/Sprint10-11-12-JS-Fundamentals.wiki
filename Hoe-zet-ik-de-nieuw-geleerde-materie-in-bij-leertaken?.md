@@ -11,6 +11,33 @@ function startAnimation (){
 
 Het volgende hoofdstuk is Hoofdstuk 3, en gaat om nummers. 
 
+
+
+Hoofdstuk 4 is alles dat gaat om variabelen.
+
+````JS
+const planeIcon = document.getElementById('planeIcon'),
+	  contactForm = document.querySelector('form.send')
+````
+````JS
+let form = document.querySelector('form.like')
+````
+
+Hoofdstuk 5 Conditions
+
+````JS
+	}).then(function(responseHTML) {
+		if (document.startViewTransition) {
+			document.startViewTransition(function() {
+				document.querySelector('.likes').outerHTML = responseHTML
+			});
+		} else {
+			document.querySelector('.likes').outerHTML = responseHTML
+		}
+		form.classList.remove('is-loading')
+	});
+````
+
 ````JS
 function showList(val) {
     if(val==1) {
@@ -25,14 +52,4 @@ function showList(val) {
 		aanbodTitle.style.display='block'
     }
 }
-````
-
-Hoofdstuk 4 is alles dat gaat om variabelen.
-
-````JS
-const planeIcon = document.getElementById('planeIcon'),
-	  contactForm = document.querySelector('form.send')
-````
-````JS
-let form = document.querySelector('form.like')
 ````
