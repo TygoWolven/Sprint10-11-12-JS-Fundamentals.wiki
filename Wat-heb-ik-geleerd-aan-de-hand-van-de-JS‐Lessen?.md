@@ -36,7 +36,11 @@ if (grade >= 10) {
 }
 ````
 
-Naast variabelen kun je ook genoeg andere ``conditions`` opstellen.
+Naast variabelen kun je ook genoeg andere ``conditions`` opstellen. Hiervoor zijn een aantal tekens met allemaal hun eigen betekenis:
+- groter of gelijk aan >=
+- kleiner of gelijk aan <=
+- is gelijk aan ===
+- is niet gelijk aan !==
 
 ## Hoofdstuk 6: ``Arrays I``
 
