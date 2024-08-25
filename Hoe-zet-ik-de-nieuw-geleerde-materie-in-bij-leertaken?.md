@@ -12,3 +12,21 @@ function startAnimation (){
 ````JS
 const listVraag = document.getElementById('listVraag');
 ````
+
+Het volgende hoofdstuk is Hoofdstuk 3, en gaat om nummers. 
+
+````JS
+function showList(val) {
+    if(val==1) {
+        listVraag.style.display='grid'
+        listAanbod.style.display='none'
+		vraagTitle.style.display='block'
+		aanbodTitle.style.display='none'
+    } if(val==2) {
+        listVraag.style.display='none'
+        listAanbod.style.display='grid'
+		vraagTitle.style.display='none'
+		aanbodTitle.style.display='block'
+    }
+}
+````
