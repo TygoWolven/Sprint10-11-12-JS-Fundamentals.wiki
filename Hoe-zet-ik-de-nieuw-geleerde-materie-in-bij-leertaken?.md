@@ -53,3 +53,14 @@ function showList(val) {
     }
 }
 ````
+
+Hoofdstuk 6
+Arrays
+
+````JS
+app.get('/vraag-aanbod/:serviceId', function(request, response) {
+	fetchJson('https://fdnd-agency.directus.app/items/dh_services?filter={"id":' + request.params.serviceId + '}').then((serviceDetail) => {
+		response.render('service', {service: serviceDetail.data[0]})
+	})
+})
+````
