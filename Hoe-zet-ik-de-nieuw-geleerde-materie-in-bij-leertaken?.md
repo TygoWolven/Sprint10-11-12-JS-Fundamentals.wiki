@@ -14,7 +14,11 @@ function startAnimation (){
 ````
 
 ## Hoofdstuk 3: ``Numbers`` 
-
+````EJS
+<h3 class="capsLock">
+    <%= database.title.length > 18 ? database.title.slice(0, 18) + '...' : database.title %>
+</h3>
+````
 
 ## Hoofdstuk 4: ``Variables`` 
 Hoofdstuk 4 is het hoofdstuk van de variabelen. Hierbij hebben we het over ``let`` en ``const`` om variabelen aan te maken. Hier maakt elke developer oneindig gebruik van, dus ik ook! Hierbij een paar voorbeelden waar ik deze heb ingezet.
