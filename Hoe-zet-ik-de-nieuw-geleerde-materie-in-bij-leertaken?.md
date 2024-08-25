@@ -17,7 +17,7 @@ function startAnimation (){
 
 
 ## Hoofdstuk 4: ``Variables`` 
-Hoofdstuk 4 is het hoofdstuk van de variabelen. Hierbij hebben we het over ``let`` en ``const`` om variabelen aan te maken. Hier maakt elke developer oneindig gebruik van, dus ik ook! Hierbij een aantal voorbeelden waar ik deze heb ingezet.
+Hoofdstuk 4 is het hoofdstuk van de variabelen. Hierbij hebben we het over ``let`` en ``const`` om variabelen aan te maken. Hier maakt elke developer oneindig gebruik van, dus ik ook! Hierbij een paar voorbeelden waar ik deze heb ingezet.
 
 ````JS
 const listVraag = document.getElementById('listVraag'),
