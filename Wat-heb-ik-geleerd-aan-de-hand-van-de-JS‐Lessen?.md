@@ -20,7 +20,8 @@ Hoofdstuk nummer 3 was een hoofdstuk waar ik wat meer bij na moest denken. Zo we
 
 In de laatste vraag van dit hoofdstuk ging het om ``Get division remainder by 2``. Dit vond ik een vrij lastige opgave omdat ik niet helemaal snapte wat nu de bedoeling was. Dat kwam vooral omdat hier een wat complexere formule bij kwam kijken. Na een aantal dingen geprobeerd te hebben kwam ik er wel uit, maar ik denk dat het een goed idee als ik hier binnenkort nogmaals even naar kijk.
 
-## Hoofdstuk 4: ``Variables``
+## Hoofdstuk 4: ``Variables`` ✅
+In dit hoofdstuk werden de variabelen ``let`` en ``const`` behandeld. Deze kende ik al heel goed omdat ik deze al vaak heb moeten gebruiken binnen mijn projecten. Uit dit hoofdstuk is mij wel duidelijker geworden wat precies het verschil is tussen deze 2. Zo kun je de ``let`` later nog opnieuw toewijzen, terwijl de ``const`` dat niet meer kan.
 
 ## Hoofdstuk 5: ``Conditions``
 
