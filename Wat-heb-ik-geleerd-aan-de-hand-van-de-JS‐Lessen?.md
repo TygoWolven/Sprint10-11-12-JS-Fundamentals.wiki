@@ -46,6 +46,6 @@ Hiervoor zijn een aantal tekens met allemaal hun eigen betekenis:
 ## Hoofdstuk 6: ``Arrays I`` ✅
 Hoofdstuk 6 is het eerste deel dat gaat over de Arrays. Toen ik dit woord zag kwam er direct een deel van herkenning naar boven, omdat ik al eens gebruik had gemaakt van Arrays.
 
-Wat ik heel gek vond tijdens het maken van dit hoofdstuk, is dat je bij het tellen binnen arrays begint bij 0. Waarom zou je niet gewoon bij 1 beginnen?
+Wat ik heel gek vond tijdens het maken van dit hoofdstuk, is dat je bij het tellen binnen arrays begint bij 0. Waarom zou je niet gewoon bij 1 beginnen? Blijkbaar komt dat doordat er binnen een array allemaal elementen zitten, en de array dan het element pakt dat op 0 elementen afstand zit. Dus als de array dan een element zou pakken op 1 element afstand, zou dat de 2e naam binnen de array zijn.
 
 ## Hoofdstuk 7: ``Arrays II & Callbacks``
