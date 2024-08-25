@@ -28,7 +28,7 @@ let form = document.querySelector('form.like')
 ````
 
 ## Hoofdstuk 5: ``Conditions`` 
-Hoofdstuk 5 Conditions
+Dit hoofdstuk heeft mij geholpen bij het opzetten van ``if`` & ``else`` statements. Zo heb ik met het gebruik van ``conditions`` bepaalde regels code laten uitvoeren. Kijk bijvoorbeeld bij de tweede functie, hier heb ik geschreven dat als de _value_ 1 is dat die code uitgevoerd moet worden. Maar als de _value_ 2 is moet de andere code uitgevoerd worden.
 
 ````JS
 	}).then(function(responseHTML) {
