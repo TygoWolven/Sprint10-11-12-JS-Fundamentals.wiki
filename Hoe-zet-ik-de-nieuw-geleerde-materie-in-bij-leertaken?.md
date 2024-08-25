@@ -93,7 +93,7 @@ questions.push(request.body.info)
 
 ````
 
-Verder kun je ook door arrays heen loopen met een ``forEach`` loop. Dit heb ik ook toegepast in 1 van mijn laatste projecten aan de hand van EJS.
+Verder kun je ook door arrays heen loopen met een ``forEach`` loop. Dit heb ik ook toegepast in 1 van mijn laatste projecten aan de hand van EJS. De gehele content binnenin deze loop laat ik even weg voor de overzichtelijkheid.
 
 ````EJS
       <ul id="listVraag">
