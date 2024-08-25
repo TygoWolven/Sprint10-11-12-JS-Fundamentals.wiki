@@ -24,6 +24,7 @@ In de laatste vraag van dit hoofdstuk ging het om ``Get division remainder by 2`
 In dit hoofdstuk werden de variabelen ``let`` en ``const`` behandeld. Deze kende ik al heel goed omdat ik deze al vaak heb moeten gebruiken binnen mijn projecten. Uit dit hoofdstuk is mij wel duidelijker geworden wat precies het verschil is tussen deze 2. Zo kun je de ``let`` later nog opnieuw toewijzen, terwijl de ``const`` dat niet meer kan.
 
 ## Hoofdstuk 5: ``Conditions``
+Alles in dit hoofdstuk gaat om de ``if`` & ``else`` statements binnen Javascript, maar voor deze statements heb je verschillende conditions om te gebruiken. 
 
 ## Hoofdstuk 6: ``Arrays I``
 
