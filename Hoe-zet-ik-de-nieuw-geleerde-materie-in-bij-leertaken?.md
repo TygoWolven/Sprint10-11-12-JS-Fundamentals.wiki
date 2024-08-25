@@ -2,15 +2,11 @@ Bij het kopje "[Wat heb ik geleerd aan de hand van de JS-Lessen?](https://github
 
 Om te beginnen bij het eerste hoofdstuk, hiervan heb ik nog niets weten toe te passen in mijn projecten. Simpelweg omdat ik nog niks heb hoeven optellen of vermenigvuldigen, dit is namelijk alles wat er in het eerste hoofdstuk werd besproken.
 
-Hoofdstuk 2 was wel een nuttig hoofdstuk, dit gaat om strings. Strings maak je door de ``"`` en ``'`` icoontjes te gebruiken. Alle tekst die hier binnen staat zal gezien worden als string. Zo heb ik dit ingezet bij het maken van functies, maar ook variabelen binnen Javascript.
-
+Hoofdstuk 2 was wel een nuttig hoofdstuk, dit gaat om strings. Strings maak je door de ``"`` en ``'`` icoontjes te gebruiken. Alle tekst die hier binnen staat zal gezien worden als string. Zo heb ik dit bijvoorbeeld ingezet bij het maken van functies.
 ````JS
 function startAnimation (){
 	planeIcon.classList.add('planeAnimation')
 }
-````
-````JS
-const listVraag = document.getElementById('listVraag');
 ````
 
 Het volgende hoofdstuk is Hoofdstuk 3, en gaat om nummers. 
