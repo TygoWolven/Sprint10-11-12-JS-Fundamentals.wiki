@@ -99,39 +99,7 @@ Verder kun je ook door arrays heen loopen met een ``forEach`` loop. Dit heb ik o
       <ul id="listVraag">
         <% hallenData.forEach(function(database) { %>
           <% if (database.type == 'vraag' ) { %>
-            <li class="activityItem">
-              <div class="activityImage">
-                <% if (database.image) { %>
-                  <picture>
-                    <source srcset="https://fdnd-agency.directus.app/assets/<%= database.image %>?format=avif" type="image/avif">
-                    <source srcset="https://fdnd-agency.directus.app/assets/<%= database.image %>?format=webp" type="image/webp">
-                    <img loading="lazy" src="https://fdnd-agency.directus.app/assets/<%= database.image %>" alt="Afbeelding voor het initiatief">
-                  </picture>
-                <% } %>
-              </div>
-  
-              <div class="description">
-                <a href="/initiatief/<%= database.id %>">
-                  <h3 class="capsLock"><%= database.title.length > 18 ? database.title.slice(0, 18) + '...' : database.title %></h3>
-                </a>
-
-                <span class="likes"><%= database.likes %></span> <span>likes</span>
-  
-                <% if (database.start_date) { %>
-                  <p>
-                    <span class="descriptionDate">
-                      <%= database.start_date %>
-                    <% if (database.end_date) { %>
-                      tot <%= database.end_date %>
-                    </span>
-                    <% } %>
-                  </p>
-                <% } %>
-                
-                <p><%= database.short_description.length > 125 ? database.short_description.slice(0, 125) + '...' : database.short_description %></p>
-                <a href="/initiatief/<%= database.id %>"><button class="extraBold">Meer informatie</button></a>
-
-              </div>
+▼           <li class="activityItem">
             </li>
           <% } %>
         <% }) %>
