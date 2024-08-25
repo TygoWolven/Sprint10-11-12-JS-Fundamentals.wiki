@@ -1,4 +1,4 @@
-Bij het kopje "[Wat heb ik geleerd aan de hand van de JS-Lessen?](https://github.com/TygoWolven/Sprint10-11-12-JS-Fundamentals/wiki/Wat-heb-ik-geleerd-aan-de-hand-van-de-JS%E2%80%90lessen%3F)" heb ik korte notities gemaakt van wat er is behandeld bij de JS-Fundamentals. Bij dit kopje ga ik echter noteren wat ik hiervan heb kunnen toepassen bij mijn leertaken.
+Bij het kopje "[Wat heb ik geleerd aan de hand van de JS-Lessen?](https://github.com/TygoWolven/Sprint10-11-12-JS-Fundamentals/wiki/Wat-heb-ik-geleerd-aan-de-hand-van-de-JS%E2%80%90lessen%3F)" heb ik korte notities gemaakt van wat er is behandeld bij de JS-Fundamentals. Bij dit kopje ga ik echter noteren wat ik hiervan heb kunnen toepassen bij mijn leertaken. Dit ga ik behandelen per hoofdstuk voor de duidelijkheid.
 
 ## Hoofdstuk 1: ``Basic Functions`` 
 Om te beginnen bij het eerste hoofdstuk, hiervan heb ik nog niets weten toe te passen in mijn projecten. Simpelweg omdat ik nog niks heb hoeven optellen of vermenigvuldigen, dit is namelijk alles wat er in het eerste hoofdstuk werd besproken.
