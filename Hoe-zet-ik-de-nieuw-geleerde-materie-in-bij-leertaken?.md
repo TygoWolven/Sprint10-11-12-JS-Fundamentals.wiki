@@ -60,8 +60,7 @@ function showList(val) {
 ````
 
 ## Hoofdstuk 6: ``Arrays I`` 
-Hoofdstuk 6
-Arrays
+Een heel hoofdstuk over arrays. Dat is nog eens handig om de kennis wat op te spijkeren. Zo heb ik uit dit hoofdstuk geleerd dat je elementen een array in kunt pushen aan de hand van ``.push``, maar ook dat het systeem met elementen tellen heel raar is. Zo begin je met tellen bij 0 in plaats van bij 1. 
 
 ````JS
 app.get('/vraag-aanbod/:serviceId', function(request, response) {
@@ -70,7 +69,12 @@ app.get('/vraag-aanbod/:serviceId', function(request, response) {
 	})
 })
 ````
+In dit kleine stukje selecteer ik dus het eerste element uit de array.
+````JS
+{service: serviceDetail.data[0]}
+````
 
+In deze code heb ik een POST-Route gemaakt die een bericht pusht naar een arrray genaamt 'questions'.
 ````JS
 app.post('/contact', async function (request, response) {
 	questions.push(request.body.info)
