@@ -14,6 +14,8 @@ function startAnimation (){
 ````
 
 ## Hoofdstuk 3: ``Numbers`` 
+Dit hoofdstuk ging over het algemene gebruik van cijfers binnen Javascript. Zo heb ik cijfers weten te gebruiken om de lengte van een titel af te hakken. Zo vertel ik dat als de titel langer is dan 18 letters, hij deze moet slicen en er vervolgens 3 puntjes achter moet zetten.
+
 ````EJS
 <h3 class="capsLock">
     <%= database.title.length > 18 ? database.title.slice(0, 18) + '...' : database.title %>
