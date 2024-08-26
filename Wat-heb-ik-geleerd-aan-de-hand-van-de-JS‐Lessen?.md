@@ -50,7 +50,7 @@ Je kunt in Javascript meer elementen toevoegen in een array door ``.push`` te ge
 
 Wat ik heel gek vond tijdens het maken van dit hoofdstuk, is dat als je een element wilt pakken uit de array je begint met tellen bij 0. Waarom zou je niet gewoon bij 1 beginnen? Blijkbaar komt dat doordat er binnen een array allemaal elementen zitten, en de array dan het element pakt dat op 0 elementen afstand zit. Dus als de array dan een element zou pakken op 1 element afstand, zou dat de 2e naam binnen de array zijn.
 
-## Hoofdstuk 7: ``Arrays II & Callbacks``
+## Hoofdstuk 7: ``Arrays II & Callbacks`` ✅
 Dit hoofdstuk is een vervolg op Hoofdstuk 6. Alleen hier krijg je meerdere functies te zien die je kunt gebruiken bij Arrays. Zo heb ik geleerd over de volgende functies:
 - ``.filter`` met deze functie krijg je een gefilterde array terug
 - ``.find`` met deze functie krijg je een los item uit een array terug
