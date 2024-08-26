@@ -113,16 +113,4 @@ Verder kun je ook door arrays heen loopen met een ``forEach`` loop. Dit heb ik o
 ```` 
 
 ## Hoofdstuk 7: ``Arrays II & Callbacks``
-Dit hoofdstuk is een vervolg op Hoofdstuk 6. Alleen hier krijg je meerdere functies te zien die je kunt gebruiken bij Arrays. Zo heb ik geleerd over de volgende functies:
-- ``.filter`` met deze functie krijg je een gefilterde array terug
-- ``.find`` met deze functie krijg je een los item uit een array terug
-- ``.map`` met deze functie kun je content binnen een array transformeren
-- ``.includes`` met deze functie kun je kijken of een array een item bezit
-- ``.join`` met deze functie bepaal je wat er tussen array items komt te staan na een stringify
 
-Ik vond dit een vrij uitdagend hoofdstuk om te maken. Zo had ik bijvoorbeeld moeite met de opdracht "Classroom Project I". Hierin moest je meerdere functies maken met elke een verschillende bedoeling. Maar bij een latere functie moest je weer gebruik maken van een eerdere functie. Zo bleef je experimenteren met nieuwe dingen.
-
-## Einde
-En zo heb ik alle hoofdstukken afgerond van de free-trial!
-
-<img width="300" src="https://github.com/user-attachments/assets/da6c0f0e-caec-4a0c-9124-0e52ec794dc6">
