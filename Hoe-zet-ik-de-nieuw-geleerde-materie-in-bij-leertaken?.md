@@ -113,4 +113,4 @@ Verder kun je ook door arrays heen loopen met een ``forEach`` loop. Dit heb ik o
 ```` 
 
 ## Hoofdstuk 7: ``Arrays II & Callbacks``
-
+Uit dit hoofdstuk heb ik niks toegepast in mijn leertaken. Dat komt omdat dit allemaal nieuwe leerstof voor mij was. Ik vond het wel een uitdagend hoofdstuk waar je veel uit kan leren, dus ik wil dit zeker in de toekomst gaan toepassen bij mijn nieuwe projecten in jaar 2.
