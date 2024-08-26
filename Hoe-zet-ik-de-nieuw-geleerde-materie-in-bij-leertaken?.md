@@ -120,6 +120,8 @@ Dit hoofdstuk is een vervolg op Hoofdstuk 6. Alleen hier krijg je meerdere funct
 - ``.includes`` met deze functie kun je kijken of een array een item bezit
 - ``.join`` met deze functie bepaal je wat er tussen array items komt te staan na een stringify
 
+Ik vond dit een vrij uitdagend hoofdstuk om te maken. Zo had ik bijvoorbeeld moeite met de opdracht "Classroom Project I". Hierin moest je meerdere functies maken met elke een verschillende bedoeling. Maar bij een latere functie moest je weer gebruik maken van een eerdere functie. Zo bleef je experimenteren met nieuwe dingen.
+
 ## Einde
 En zo heb ik alle hoofdstukken afgerond van de free-trial!
 
