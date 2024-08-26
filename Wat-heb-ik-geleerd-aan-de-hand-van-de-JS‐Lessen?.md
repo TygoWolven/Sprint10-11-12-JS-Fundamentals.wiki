@@ -43,6 +43,8 @@ Hiervoor zijn een aantal tekens met allemaal hun eigen betekenis:
 - is gelijk aan ===
 - is niet gelijk aan !==
 
+In dit hoofdstuk kwam er wel een vrij gecompliceerde opgave langs. Namelijk "Text Ellipsis Project III". Hierbij moest ik een deel van een string pakken _(substring)_, en hier drie puntjes achter zetten. Zie het als het afkappen van een zin. Na wat priegelen met verschillende operators kreeg ik het wel voor elkaar.
+
 ## Hoofdstuk 6: ``Arrays I`` ✅
 Hoofdstuk 6 is het eerste deel dat gaat over de Arrays. Toen ik dit woord zag kwam er direct een deel van herkenning naar boven, omdat ik al eens gebruik had gemaakt van Arrays. Binnen arrays kun je van alles kwijt, zowel cijfers als strings.
 
