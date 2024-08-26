@@ -114,11 +114,11 @@ Verder kun je ook door arrays heen loopen met een ``forEach`` loop. Dit heb ik o
 
 ## Hoofdstuk 7: ``Arrays II & Callbacks``
 Dit hoofdstuk is een vervolg op Hoofdstuk 6. Alleen hier krijg je meerdere functies te zien die je kunt gebruiken bij Arrays. Zo heb ik geleerd over de volgende functies:
-- ``.filter``
-- ``.find``
-- ``.map``
-- ``.includes``
-- ``.join``
+- ``.filter`` met deze functie krijg je een gefilterde array terug
+- ``.find`` met deze functie krijg je een los item uit een array terug
+- ``.map`` met deze functie kun je content binnen een array transformeren
+- ``.includes`` met deze functie kun je kijken of een array een item bezit
+- ``.join`` met deze functie bepaal je wat er tussen array items komt te staan na een stringify
 
 ## Einde
 En zo heb ik alle hoofdstukken afgerond van de free-trial!
